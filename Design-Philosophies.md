@@ -1,4 +1,4 @@
-# Design Pillars for the GECO Project's facilitation app
+# Design Philosophies for the GECO Project's facilitation app
 
 ## Productive Group Dynamics
 Susan Wheelan's [Integrated Model of Group Development (IMGD)](https://www.perplexity.ai/page/susan-wheelan-s-imgd-CyEACg4eSxaweN4EwTBMeQ) proposes the (simplifying it) Form -> Storm -> Norm -> Perform stages any group goes through when working towards a shared vision. Have you ever been in a team that constantly wanted to "kill each other"? It sucks! 
