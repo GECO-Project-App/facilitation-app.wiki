@@ -5,6 +5,14 @@ Shocker, but people don't read. Especially now that most people's media diet is 
 
 If you look at your joke book/cheat sheet as a facilitator during an exercise, you don't have the time and focus to read half a novel worth of text.
 
-We need to show, not tell our users what to do in a given situation. We need to utilize still graphics or, even better, motion graphics instead of text.
+We need to show, not tell, our users what to do in a given situation. We should utilize still graphics or, even better, motion graphics instead of text.
 
 This doesn't mean all text is terrible or we shouldn't use text. But we should always aim to show, then tell.
+
+## If we have text, it should be optimized for readability
+- 50-60 characters per line
+- NEVER centered text (always left aligned or block) if text is more than one line
+- Put the most important information first.
+
+## What you see is what there is?
+All necessary actions a user can take on a page should be visible within the viewport.
