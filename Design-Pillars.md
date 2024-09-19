@@ -14,5 +14,7 @@ This doesn't mean all text is terrible or we shouldn't use text. But we should a
 - NEVER centered text (always left aligned or block) if text is more than one line
 - Put the most important information first.
 
-## What you see is what there is?
+## What you see is what there is!
 All necessary actions a user can take on a page should be visible within the viewport.
+- The most important element on a given screen should be the biggest element (animation/timer/etc)
+- Color shouldn't detract attention from the most important element
