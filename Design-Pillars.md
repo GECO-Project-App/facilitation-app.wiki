@@ -22,6 +22,6 @@ Users look at your app through a toilet paper role (in terms of their visual foc
 - The most important element on a given screen should be the biggest element (animation/timer/etc)
 - Color shouldn't detract attention from the most important element
 
-##Mobile first
+## Mobile first
 We expect most of our users to use the app on mobile or in a split screen/smaller window on a desktop.
 For "full width" desktop breakpoint, the app should be contained to the center third of the screen.
