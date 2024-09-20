@@ -10,6 +10,7 @@ We need to show, not tell, our users what to do in a given situation. We should 
 This doesn't mean all text is terrible or we shouldn't use text. But we should always aim to show, then tell.
 
 ## If we have text, it should be optimized for readability
+- The font should be as large as possible and have great contrast to the BG color
 - 50-60 characters per line
 - NEVER centered text (always left aligned or block) if text is more than one line
 - Put the most important information first.
