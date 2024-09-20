@@ -19,7 +19,7 @@ This doesn't mean all text is terrible or we shouldn't use text. But we should a
 ## What you see is what there is!
 All necessary actions a user can take on a page should be visible within the viewport.
 
-## Toilet paper roll rule
+## Toilet paper roll concept
 Users look at your app through a toilet paper role (in terms of their visual focus)
 - The most important element on a given screen should be the biggest element (animation/timer/etc)
 - Color shouldn't detract attention from the most important element
