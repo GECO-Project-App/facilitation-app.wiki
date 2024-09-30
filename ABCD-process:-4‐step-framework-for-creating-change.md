@@ -25,4 +25,4 @@ Guidelines: what small things can we start doing now to gain momentum and keep t
 * Dot voting on ideas
 * Creating a first action plan
 
-![image](https://github.com/user-attachments/assets/2185c1f9-1b44-45f6-a375-e8af2c5e1fba)
+![image](https://github.com/user-attachments/assets/c4db3db2-5658-4c8d-81aa-72256f3b7c8b)
