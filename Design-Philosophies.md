@@ -1,7 +1,12 @@
 # Design Philosophies for the GECO Project's facilitation app
 
 ## Productive Group Dynamics
-Susan Wheelan's [Integrated Model of Group Development (IMGD)](https://www.perplexity.ai/page/susan-wheelan-s-imgd-CyEACg4eSxaweN4EwTBMeQ) proposes the (simplifying it) Form -> Storm -> Norm -> Perform stages any group goes through when working towards a shared vision. Have you ever been in a team that constantly wanted to "kill each other"? It sucks! 
+Susan Wheelan's [Integrated Model of Group Development (IMGD)](https://www.perplexity.ai/page/susan-wheelan-s-imgd-CyEACg4eSxaweN4EwTBMeQ) proposes the (simplifying it) 
+- Form -> 
+- Storm -> 
+- Norm -> 
+- Perform 
+stages any group goes through when working towards a shared vision. Have you ever been in a team that constantly wanted to "kill each other"? It sucks! 
 Unfortunately (or, arguably, luckily), every team has to go through these stages to become productive. I am sorry to disappoint you if you think your team doesn't. You have a storm brewing (and might not know about it).
 
 **Every product, feature, and design decision should, first and foremost, help inexperienced teams prepare for and help navigate the stages of group development.**
