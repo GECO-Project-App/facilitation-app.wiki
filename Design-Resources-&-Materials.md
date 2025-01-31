@@ -20,4 +20,5 @@ In order to create a more appealing and engaging visual and digital product, we 
 The files can be found in the community file below:
 
 # Landing Page
-In order to promote our application, we have created a landing page that potential users can access online. Here they can discover more information about our product. 
+In order to promote our application, we have created a landing page that potential users can access online. Here they can discover more information about our product. You are invited to visit [our landing page here.](https://projectgeco.carrd.co/)
+![Project Geco](https://github.com/user-attachments/assets/00d38cc2-3c58-4c3a-9cda-99542694b0b0)
