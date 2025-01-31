@@ -7,7 +7,7 @@ This page contains all the design materials and resources on our app.
 
 Throughout the design process, we primarily utilized [Figma](https://www.figma.com/) to develop our interface and collaborative design tool. This approach was adopted to create the visual design of our digital product, as well as the flow of the interface and the user experience (UX) flow of its product. 
 
-The resource can be found at the following links: 
+The resource can be found at [the following link](https://www.figma.com/community/file/1467145506187400561). That include: 
 * Meta Flow
 * Guidelines and Design Pillars
 * Wireframe Structure
