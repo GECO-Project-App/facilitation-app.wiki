@@ -1,5 +1,7 @@
-This page contains all the design materials and resources on our app. 
 
+![carrd-wiki](https://github.com/user-attachments/assets/f5fbc928-c4e9-4019-be40-015592b7f24b)
+
+This page contains all the design materials and resources on our app. 
 # User Interface (UI) and User Experience (UX)
 ![Facilitation App](https://github.com/user-attachments/assets/2f7e1855-33dd-40f8-bf40-49353370e665)
 
