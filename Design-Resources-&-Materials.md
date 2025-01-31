@@ -1,6 +1,8 @@
 This page contains all the design materials and resources on our app. 
 
 # User Interface (UI) and User Experience (UX)
+![Facilitation App](https://github.com/user-attachments/assets/2f7e1855-33dd-40f8-bf40-49353370e665)
+
 Throughout the design process, we primarily utilized [Figma](https://www.figma.com/) to develop our interface and collaborative design tool. This approach was adopted to create the visual design of our digital product, as well as the flow of the interface and the user experience (UX) flow of its product. 
 
 The resource can be found at the following link: 
