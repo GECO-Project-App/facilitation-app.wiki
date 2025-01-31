@@ -5,7 +5,11 @@ This page contains all the design materials and resources on our app.
 
 Throughout the design process, we primarily utilized [Figma](https://www.figma.com/) to develop our interface and collaborative design tool. This approach was adopted to create the visual design of our digital product, as well as the flow of the interface and the user experience (UX) flow of its product. 
 
-The resource can be found at the following link: 
+The resource can be found at the following links: 
+* Meta Flow
+* Guidelines and Design Pillars
+* Wireframe Structure
+* Design System: Components & Buttons
 
 # Motion Graphics
 In order to create a more appealing and engaging visual and digital product, we developed a number of motion graphics and interactive graphics to better visualize and enhance the information we wanted to share. We are using [Rive](https://rive.app/) to create and animate these graphics and make them live.
