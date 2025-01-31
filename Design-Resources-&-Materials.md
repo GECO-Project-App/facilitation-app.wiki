@@ -5,11 +5,10 @@ Throughout the design process, we primarily utilized Figma to develop our interf
 
 The resource can be found at the following link: 
 
-***
-
 # Motion Graphics
+In order to create a more appealing and engaging visual and digital product, we developed a number of motion graphics and interactive graphics to better visualize and enhance the information we wanted to share. We are using [Rive](https://rive.app/) to create and animate these graphics and make them live.
 
-
-***
+The files can be found in the community file below:
 
 # Landing Page
+In order to promote our application, we have created a landing page that potential users can access online. Here they can discover more information about our product. 
