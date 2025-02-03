@@ -20,8 +20,13 @@ To create a more appealing and engaging visual and digital product, we developed
 
 https://github.com/user-attachments/assets/6f65b958-dfd7-4abd-8bf1-e2b63e1b09b1
 
-
 The files can be found in the community file below:
+
+## Animation for the Landing Page
+While the majority of motion graphics for our digital product are created using Rive, we are utilizing After Effects for the animation of our landing page.
+
+https://github.com/user-attachments/assets/432d2436-ee29-4b9f-a536-b0ad26911ebd
+
 
 # Landing Page
 To promote our application, we have created a landing page that potential users can access online. Here they can discover more information about our product. You are invited to visit [our landing page here.](https://projectgeco.carrd.co/)
