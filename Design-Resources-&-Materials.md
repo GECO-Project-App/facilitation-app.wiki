@@ -24,11 +24,12 @@ https://github.com/user-attachments/assets/03f9fe07-36ab-49ce-a8a9-3c6509bbdd21
 
 The files can be found [in the community files on this page.](https://rive.app/@hejaripuguh/)
 
+![Screenshot 2025-02-03 at 1 51 07 PM](https://github.com/user-attachments/assets/b4c4fcaa-fc13-4fa7-afe5-42f5bd84a7fd)
+
 ## Animation for the Landing Page
 While the majority of motion graphics for our digital product are created using Rive, we are utilizing After Effects for the animation of our landing page.
 
 https://github.com/user-attachments/assets/432d2436-ee29-4b9f-a536-b0ad26911ebd
-
 
 # Landing Page
 To promote our application, we have created a landing page that potential users can access online. Here they can discover more information about our product. You are invited to visit [our landing page here.](https://projectgeco.carrd.co/)
