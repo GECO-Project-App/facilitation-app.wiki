@@ -31,6 +31,8 @@ While the majority of motion graphics for our digital product are created using 
 
 https://github.com/user-attachments/assets/432d2436-ee29-4b9f-a536-b0ad26911ebd
 
+https://github.com/user-attachments/assets/04635f0c-8f22-4dfa-8105-35c91b6330ec
+
 # Landing Page
 To promote our application, we have created a landing page that potential users can access online. Here they can discover more information about our product. You are invited to visit [our landing page here.](https://projectgeco.carrd.co/)
 
