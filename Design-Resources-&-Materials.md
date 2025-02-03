@@ -12,6 +12,8 @@ The Figma resource project can be found at [the following link](https://www.figm
 * Guidelines and Design Pillars
 * Wireframe Structure
 * Design System: Components & Buttons
+![Screenshot 2025-02-03 at 1 35 26 PM](https://github.com/user-attachments/assets/f64ceb23-0f94-46ea-9af1-5b80261695a2)
+
 
 # Motion Graphics
 <img width="1434" alt="rive" src="https://github.com/user-attachments/assets/dc0ba48e-fb8c-4455-b532-23cd70b8b67a" />
