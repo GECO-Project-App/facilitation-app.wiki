@@ -14,13 +14,11 @@ The Figma resource project can be found at [the following link](https://www.figm
 * Design System: Components & Buttons
 
 # Motion Graphics
-
-https://github.com/user-attachments/assets/c54190f0-3222-4beb-94a4-6b6e174594c3
-
+<img width="1434" alt="rive" src="https://github.com/user-attachments/assets/dc0ba48e-fb8c-4455-b532-23cd70b8b67a" />
 To create a more appealing and engaging visual and digital product, we developed a number of motion graphics and interactive graphics to better visualize and enhance the information we wanted to share. We are using [Rive](https://rive.app/) to create and animate these graphics and make them live.
 
 The files can be found in the community file below:
 
 # Landing Page
 To promote our application, we have created a landing page that potential users can access online. Here they can discover more information about our product. You are invited to visit [our landing page here.](https://projectgeco.carrd.co/)
-![Project Geco](https://github.com/user-attachments/assets/00d38cc2-3c58-4c3a-9cda-99542694b0b0)
+
