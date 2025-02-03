@@ -15,6 +15,8 @@ The Figma resource project can be found at [the following link](https://www.figm
 
 # Motion Graphics
 
+https://github.com/user-attachments/assets/c54190f0-3222-4beb-94a4-6b6e174594c3
+
 To create a more appealing and engaging visual and digital product, we developed a number of motion graphics and interactive graphics to better visualize and enhance the information we wanted to share. We are using [Rive](https://rive.app/) to create and animate these graphics and make them live.
 
 The files can be found in the community file below:
