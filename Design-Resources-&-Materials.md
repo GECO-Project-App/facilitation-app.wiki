@@ -22,7 +22,7 @@ To create a more appealing and engaging visual and digital product, we developed
 
 https://github.com/user-attachments/assets/6f65b958-dfd7-4abd-8bf1-e2b63e1b09b1
 
-The files can be found in the community file below:
+The files can be found [in the community files on this page.](https://rive.app/@hejaripuguh/)
 
 ## Animation for the Landing Page
 While the majority of motion graphics for our digital product are created using Rive, we are utilizing After Effects for the animation of our landing page.
