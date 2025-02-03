@@ -34,3 +34,5 @@ To promote our application, we have created a landing page that potential users 
 ![Project Geco](https://github.com/user-attachments/assets/05a424b2-090f-4f3e-a2bd-2efab5c07640)
 
 <img width="1631" alt="carrd" src="https://github.com/user-attachments/assets/a9e32605-8646-4c36-9a28-78f0d9f82519" />
+
+Should you have any further questions or require any additional information regarding the design of our digital product, please do not hesitate to contact us.
