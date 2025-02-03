@@ -6,7 +6,7 @@ This page contains all the design materials and resources on our app.
 ![Facilitation App](https://github.com/user-attachments/assets/2f7e1855-33dd-40f8-bf40-49353370e665)
 
 Throughout the design process, we primarily utilized [Figma](https://www.figma.com/) to develop our interface and collaborative design tool. This approach was adopted to create the visual design of our digital product, as well as the flow of the interface and the user experience (UX) flow of its product. 
-
+![Screenshot 2025-02-03 at 10 03 16 AM](https://github.com/user-attachments/assets/d18f9f42-387f-4af1-b969-2eef32cb4e51)
 The Figma resource project can be found at [the following link](https://www.figma.com/community/file/1467145506187400561). Which includes: 
 * Meta Flow
 * Guidelines and Design Pillars
